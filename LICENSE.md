@@ -1,6 +1,6 @@
 Required Notice: Copyright 2026 Aaron
 
-本目录下的程序代码（engine/ 内的 .py 文件、pyproject.toml）按下面的 PolyForm Noncommercial 1.0.0 许可：可以学习、研究、个人使用和修改，不可用于任何商业用途。文档和数据的许可见 LICENSE-docs.txt 与 NOTICE.md。
+本目录下的程序代码（engine/ 与 demo/ 内的 .py 文件、pyproject.toml）按下面的 PolyForm Noncommercial 1.0.0 许可：可以学习、研究、个人使用和修改，不可用于任何商业用途。文档和数据的许可见 LICENSE-docs.txt 与 NOTICE.md。
 
 ---
 
