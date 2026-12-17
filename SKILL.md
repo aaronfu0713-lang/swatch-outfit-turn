@@ -33,6 +33,19 @@ cd engine && uv sync
 
 方向最容易出错：必须是「正面 → 脸朝画面左 → 背面 → 脸朝画面右 → 正面」。
 
+**用户说用白模、手上没有转身素材，或者想先免费试一遍效果**：用 `demo/mannequin.py` 渲四条白模转身视频代替，不花额度。白模的四套衣服颜色是固定的（红上衣配黑短裙、黄色帽衫配蓝裤子、绿色连衣裙、粉色外套配卡其裤），第 4 步的卡色就用下面这组，先给用户过目：L1 `#FF627C #666665 #F2EDE4`，L2 `#FFFA4A #7499CE #F2EDE4`，L3 `#78E4C4 #2E7D62 #F2EDE4`，L4 `#F7C3D3 #D8C6AF #8B6B55`。需要装 Blender（4.x 及以上）。
+
+```bash
+blender -b -P ../demo/mannequin.py -- out/mannequin
+for L in L1 L2 L3 L4; do
+  ffmpeg -v error -y -framerate 24 -start_number 0 -i out/mannequin/${L}_frames/f_%04d.png \
+    -filter_complex "color=white:s=1080x1920:r=24[bg];[bg][0:v]overlay=shortest=1,format=yuv420p" \
+    -c:v libx264 -crf 14 out/mannequin/$L.mp4
+done
+```
+
+出来的 `out/mannequin/L1.mp4`–`L4.mp4` 就是第 3 步要的四条素材。
+
 ### 3. 预处理素材
 
 ```bash
