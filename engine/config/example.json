@@ -1,0 +1,12 @@
+{
+ "looks": [
+  {"name": "L1", "colors": ["#C20221", "#EDE2D6", "#2E2A27"]},
+  {"name": "L2", "colors": ["#E29AA0", "#E8D6CE", "#D9A49D"]},
+  {"name": "L3", "colors": ["#66634F", "#ECEAE6", "#3A3B31"]},
+  {"name": "L4", "colors": ["#3762A6", "#B48254", "#64452C"]}
+ ],
+ "width": 1080,
+ "height": 1920,
+ "fps": 59.94,
+ "motion": "data/motion.json"
+}

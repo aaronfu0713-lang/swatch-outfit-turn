@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+engine/data/clips/
+engine/out/
+engine/config/my.json
+.DS_Store
